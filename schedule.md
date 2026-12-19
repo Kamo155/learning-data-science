@@ -1,0 +1,1 @@
+Week 1: Python basics on weekdays, math review on weekends.
